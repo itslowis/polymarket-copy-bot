@@ -31,7 +31,7 @@
     "dotenv": "^17.4.2",
     "ethers": "^6.16.0",
     "viem": "^2.46.3",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "comments": {
     "overrides": "Forces a patched ws across the tree. @ethersproject/providers v5, pulled in by @polymarket/clob-client-v2, otherwise resolves ws@8.18.0, which has a known uninitialized-memory-disclosure advisory. Same major version, so this is a safe pin. Revisit once the client drops its ethers v5 dependency."
